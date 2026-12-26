@@ -1,27 +1,36 @@
+<!-- Animated Wave Header -->
 <div align="center">
-
-  <!-- Animated Typing Header -->
-  <a href="https://niwarshana.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F472B6&center=true&vCenter=true&width=500&lines=Hi+there+%F0%9F%91%8B%2C+I'm+Navod+Niwarshana;Creator+%40+Lesi+Iskole+Productions;Building%2C+Learning+%26+Shipping+Code" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <a href="https://niwarshana.github.io"><img src="https://img.shields.io/badge/Portfolio-niwarshana.github.io-FF69B4?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-    <img src="https://img.shields.io/badge/Lesi_Iskole_Productions-Creator-8A2BE2?style=for-the-badge" alt="Lesi Iskole Productions" />
-    <img src="https://komarev.com/ghpvc/?username=lesiniwarshana&label=Profile%20Views&color=ec4899&style=for-the-badge" alt="Profile Views" />
-  </p>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:A855F7,100:EC4899&height=190&section=header&text=Navod%20Niwarshana&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Creator%20%40%20Lesi%20Iskole%20Productions%20%E2%80%A2%20Developer%20%26%20Builder&descAlignY=60&descSize=16" width="100%" alt="Header Banner" />
 </div>
 
----
+<!-- Typing Intro (wider width so nothing clips) -->
+<div align="center">
+  <a href="https://niwarshana.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Building+digital+experiences+at+Lesi+Iskole+Productions;Currently+crafting+skill_academy;Always+learning,+shipping,+and+leveling+up+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</div>
 
-### 🧑‍💻 About Me
+<p align="center">
+  <a href="https://niwarshana.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-niwarshana.github.io-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/lesiniwarshana">
+    <img src="https://img.shields.io/badge/Studio-Lesi_Iskole_Productions-A855F7?style=for-the-badge&logo=youtube&logoColor=white" alt="Lesi Iskole Productions" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=lesiniwarshana&label=Views&color=EC4899&style=for-the-badge" alt="Profile Views" />
+</p>
 
-```yaml
-name: Navod Niwarshana
-username: lesiniwarshana
-pronouns: he/him
-studio: Lesi Iskole Productions
-website: [https://niwarshana.github.io](https://niwarshana.github.io)
-current_focus: Building skill_academy & exploring new tech
-fun_fact: Just getting started on GitHub — watch this space grow!
+<br/>
+
+## ⚡ About Me
+
+> Crafting clean, practical software and creative digital content under **Lesi Iskole Productions**. Focused on turning ideas into real projects while continuously exploring modern web technologies.
+
+```yml
+name:          Navod Niwarshana
+handle:        lesiniwarshana
+pronouns:      he/him
+organization:  Lesi Iskole Productions
+website:       [https://niwarshana.github.io](https://niwarshana.github.io)
+focus:         Building skill_academy & modern web apps
+status:        Open to collaborations & new ideas
